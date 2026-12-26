@@ -124,11 +124,12 @@ export default function App() {
   const [themeIndex, setThemeIndex] = useState(() => {
     if (typeof window !== 'undefined') {
       const savedIndex = Number.parseInt(localStorage.getItem('darkThemeIndex') ?? '', 10)
-      if (!Number.isNaN(savedIndex) && savedIndex >= 0 && savedIndex < DARK_THEMES.length) {
-        return (savedIndex + 1) % DARK_THEMES.length
+      if (!Number.isNaN(savedIndex) && savedIndex >= 0 && savedIndex < DARK_THEMES.length && DARK_THEMES.length > 1) {
+        const offset = 1 + Math.floor(Math.random() * (DARK_THEMES.length - 1))
+        return (savedIndex + offset) % DARK_THEMES.length
       }
     }
-    return 0
+    return Math.floor(Math.random() * DARK_THEMES.length)
   })
 
   const currentTheme = DARK_THEMES[themeIndex]
