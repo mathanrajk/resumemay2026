@@ -620,7 +620,7 @@ export default function App() {
             <span className="section-kicker">CREDENTIALS</span>
             <h2>Certifications & Courses</h2>
             <p className="section-sub">
-              Verified certifications in React, TypeScript, Python, React Native, Testing, and modern Web Standards.
+              Verified certifications in React, .NET, TypeScript, Python, React Native, Testing, and modern Web Standards.
             </p>
           </div>
 

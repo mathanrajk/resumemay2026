@@ -15,7 +15,7 @@ export const profile = {
     { label: 'Experience', value: '3 Years and 11 Months' },
     { label: 'Former Role', value: 'Level 3 @ Syncfusion' },
     { label: 'Promotions', value: '4 Levels' },
-    { label: 'Certifications', value: '9 Completed' },
+    { label: 'Certifications', value: '10 Completed' },
   ],
 }
 
@@ -158,17 +158,18 @@ export const projects = [
 ]
 
 export const skills = [
-  ['Languages', 'TypeScript, JavaScript, Python'],
+  ['Languages', 'TypeScript, JavaScript, Python, C#'],
   ['Frontend', 'React, Next.js, HTML5, CSS3, Webpack, Vite'],
   ['State Management', 'Redux, Redux Toolkit, Context API, TanStack Query'],
   ['Mobile Development', 'React Native'],
-  ['Backend & Database', 'Node.js, Express, MongoDB, Cloudinary'],
+  ['Backend & Database', 'Node.js, Express, .NET 10, ASP.NET Core Web API, MongoDB, Cloudinary'],
   ['Testing & Quality', 'Jest, React Testing Library'],
   ['Tools & Workflows', 'Git, VS Code, CI/CD, REST APIs, Agile'],
 ]
 
 // Put each image in public/certificates/ using the file name below.
 export const certificates = [
+  { file: 'react-19-dotnet-10.jpg', title: 'React 19 and .NET 10 API – The Complete Full Stack Bootcamp', by: 'Udemy', category: 'Full Stack' },
   { file: 'python-zero-to-hero.jpg', title: 'Python Programming Zero to Hero: Complete Python Bootcamp', by: 'GUVI | HCL', category: 'Language' },
   { file: 'react-native-redux-express.jpg', title: 'React Native, Redux & Express – Full Stack React Native', by: 'Udemy', category: 'Mobile & Backend' },
   { file: 'typescript.jpg', title: 'Understanding TypeScript', by: 'Udemy', category: 'Language' },
